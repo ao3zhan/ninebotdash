@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8fb">
+  <title>隐私说明 - NinebotDash</title>
+  <meta name="description" content="NinebotDash 隐私说明：了解应用本地权限、蓝牙凭证、高德 Key 与投屏数据的使用方式。">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" type="image/png" href="imgase/ninebotdash_app-icon.png">
+  <link rel="stylesheet" href="static/css/ninebotdash_style.css?v=20261202c">
+</head>
+<body>
+  <header class="ninebotdash_header is-scrolled">
+    <div class="ninebotdash_container ninebotdash_header-inner">
+      <a class="ninebotdash_brand" href="index.html">
+        <img src="imgase/ninebotdash_app-icon.png" width="46" height="46" alt="NinebotDash 图标">
+        <span class="ninebotdash_brand-copy"><strong>NinebotDash</strong><small>FLUXCLUSTER HMI</small></span>
+      </a>
+      <nav class="ninebotdash_nav" aria-label="辅助导航">
+        <a href="index.html">返回首页</a>
+        <a class="ninebotdash_nav-download" href="https://go.codfolio.com/?type=NinebotDash">免费下载</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ninebotdash_legal-page">
+    <article class="ninebotdash_legal-shell">
+      <p class="ninebotdash_section-label">PRIVACY</p>
+      <h1>隐私说明</h1>
+      <p class="ninebotdash_legal-intro">NinebotDash 的隐私设计以“数据留在本机”为原则。本页说明应用在实现投屏、测速、蓝牙遥测与导航时需要使用的信息，以及这些信息的处理边界。</p>
+
+      <div class="ninebotdash_legal-card">
+        <h2>1. 定位、运动与网络权限</h2>
+        <p>应用需要定位与运动传感器权限来计算车速、里程、均速、极速和纵向 G 值。定位数据用于测速与路线导航；本地网络和附近设备权限用于连接仪表热点、发现设备、读取蓝牙遥测和执行投屏。应用不会因为上述权限而上传骑行轨迹到 NinebotDash 自建服务器。</p>
+
+        <h2>2. 蓝牙凭证与车辆信息</h2>
+        <p>若用户选择启用离线蓝牙实车遥测，相关蓝牙凭证仅加密保存在设备本机（iOS Keychain 或 Android Keystore），不会由 NinebotDash 上传网络，也不会写入公开日志。请在合法、安全的前提下使用自己有权访问的车辆与设备。</p>
+
+        <h2>3. 高德导航 Key</h2>
+        <p>用户配置的个人高德 Web 服务 Key 仅保存在本机。应用在请求高德搜索、路径规划和静态底图接口时，会按要求向高德服务发送必要参数；这是使用导航功能的必要条件。高德服务对数据的处理适用高德开放平台的相关规则。</p>
+
+        <h2>4. 日志与诊断信息</h2>
+        <p>应用可导出用于故障排查的文本日志。日志设计为脱敏，不包含蓝牙凭证、导航 Key 等敏感信息。是否保存或向他人提供日志由用户自行决定，分享前建议再次检查其中是否包含个人信息。</p>
+
+        <h2>5. 本站与下载跳转</h2>
+        <p>本站是 NinebotDash 的产品介绍页，不要求注册，不主动收集姓名、手机号或支付信息。点击下载按钮会跳转至外部下载入口，外部页面可能适用其自身隐私政策。请不要向陌生人提供账号、密码、验证码或车辆凭证。</p>
+
+        <h2>6. 数据安全与风险提示</h2>
+        <p>任何本地存储或无线通信都无法保证绝对安全。请妥善保管设备、系统账号、蓝牙凭证与第三方导航 Key，并定期更新操作系统。发现安全问题或隐私方面的疑问，可通过 <a href="contact.html">联系我们</a> 页面提供的公开渠道反馈。</p>
+      </div>
+
+      <a class="ninebotdash_legal-back" href="index.html">← 返回 NinebotDash 首页</a>
+    </article>
+  </main>
+
+  <footer class="ninebotdash_footer">
+    <div class="ninebotdash_container">
+      <div class="ninebotdash_footer-bottom">
+        <p>© 2026 NinebotDash · 独立第三方开源项目</p>
+        <p>Ninebot、Segway、九号、ZEEHO、极核均为各自权利人的商标。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

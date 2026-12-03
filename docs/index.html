@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8fb">
+  <title>NinebotDash 使用教程 - iOS / Android 安装与仪表投屏指南</title>
+  <meta name="description" content="NinebotDash 图文使用教程：iOS 与 Android 安装、权限设置、九号及极核仪表连接、主题选择、高德骑行导航、蓝牙遥测和常见问题排查。">
+  <meta name="keywords" content="NinebotDash教程,九号仪表投屏教程,极核仪表连接,高德骑行导航,蓝牙遥测,Android投屏,iOS仪表投屏">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ninebotdash.cn/docs/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="NinebotDash">
+  <meta property="og:title" content="NinebotDash 使用教程 - 安装、连接与仪表投屏">
+  <meta property="og:description" content="从下载安装到连接九号 / 极核仪表，包含权限、主题、导航、蓝牙遥测与故障排查。">
+  <meta property="og:url" content="https://ninebotdash.cn/docs/">
+  <meta property="og:image" content="https://ninebotdash.cn/imgase/ninebotdash_theme-cockpit.webp">
+  <link rel="icon" type="image/png" href="../imgase/ninebotdash_app-icon.png">
+  <link rel="stylesheet" href="../static/css/ninebotdash_style.css?v=20261202c">
+  <link rel="stylesheet" href="ninebotdash_docs.css?v=20261202c">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "NinebotDash 安装与仪表投屏教程",
+    "description": "安装 NinebotDash，授予权限并连接九号或极核全彩仪表，开始主题投屏。",
+    "image": "https://ninebotdash.cn/imgase/ninebotdash_theme-cockpit.webp",
+    "totalTime": "PT10M",
+    "tool": [
+      {"@type": "HowToTool", "name": "支持 iOS 16.0+ 的 iPhone"},
+      {"@type": "HowToTool", "name": "支持 Android 8.0+ 的手机"},
+      {"@type": "HowToTool", "name": "九号或极核全彩 TFT 仪表"}
+    ],
+    "step": [
+      {"@type": "HowToStep", "name": "下载并安装", "text": "根据手机系统下载 NinebotDash IPA 或 APK 并完成安装。"},
+      {"@type": "HowToStep", "name": "授予权限", "text": "开启定位、本地网络、附近设备、运动与通知权限。"},
+      {"@type": "HowToStep", "name": "连接仪表", "text": "连接仪表 Wi-Fi 或 Wi-Fi Direct，关闭官方 App 后台，然后开始投屏。"}
+    ]
+  }
+  </script>
+</head>
+<body class="ninebotdash_docs-page">
+  <a class="ninebotdash_skip" href="#ninebotdash_docs-main">跳到正文</a>
+
+  <header class="ninebotdash_header" id="ninebotdash_header">
+    <div class="ninebotdash_container ninebotdash_header-inner">
+      <a class="ninebotdash_brand" href="../index.html" aria-label="NinebotDash 首页">
+        <img src="../imgase/ninebotdash_app-icon.png" width="46" height="46" alt="NinebotDash 图标">
+        <span class="ninebotdash_brand-copy">
+          <strong>NinebotDash</strong>
+          <small>FLUXCLUSTER HMI</small>
+        </span>
+      </a>
+
+      <button class="ninebotdash_menu-toggle" type="button" aria-expanded="false" aria-controls="ninebotdash_nav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="ninebotdash_nav" id="ninebotdash_nav" aria-label="主要导航">
+        <a href="../index.html#ninebotdash_features">产品特性</a>
+        <a href="../index.html#ninebotdash_themes">主题画廊</a>
+        <a href="index.html" aria-current="page">使用教程</a>
+        <a href="../index.html#ninebotdash_faq">常见问题</a>
+        <a class="ninebotdash_nav-download" href="https://go.codfolio.com/?type=NinebotDash">免费下载</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="ninebotdash_docs-main">
+    <section class="ninebotdash_docs-head">
+      <div class="ninebotdash_container">
+        <nav class="ninebotdash_docs-breadcrumb" aria-label="面包屑">
+          <a href="../index.html">首页</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">使用教程</span>
+        </nav>
+        <h1><span>NinebotDash</span> <span>使用教程</span></h1>
+        <p>从安装应用到让全彩仪表亮起，本教程按照实际使用顺序说明 iOS、Android 安装方式，权限授予、仪表连接、主题选择、导航配置与常见故障排查。</p>
+        <div class="ninebotdash_docs-meta">
+          <span>iOS 16.0+</span>
+          <span>Android 8.0+</span>
+          <span>九号 5 寸主力支持</span>
+          <span>极核 6.2 寸实验性支持</span>
+          <span>约 10 分钟完成首次设置</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ninebotdash_container ninebotdash_docs-layout">
+      <aside class="ninebotdash_docs-sidebar">
+        <details class="ninebotdash_docs-toc" open>
+          <summary>本页目录</summary>
+          <nav aria-label="教程目录">
+            <a href="#install"><span>01</span>下载与安装</a>
+            <a href="#permissions"><span>02</span>授予必要权限</a>
+            <a href="#connect"><span>03</span>连接仪表并投屏</a>
+            <a href="#themes"><span>04</span>主题与数据显示</a>
+            <a href="#navigation"><span>05</span>高德骑行导航</a>
+            <a href="#bluetooth"><span>06</span>蓝牙遥测与电量</a>
+            <a href="#performance"><span>07</span>帧率与连接保护</a>
+            <a href="#troubleshooting"><span>08</span>故障排查</a>
+          </nav>
+        </details>
+        <a class="ninebotdash_docs-download" href="https://go.codfolio.com/?type=NinebotDash">
+          <span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+            获取 NinebotDash
+          </span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </aside>
+
+      <article class="ninebotdash_docs-article">
+        <section class="ninebotdash_docs-section" id="install">
+          <h2><span class="ninebotdash_docs-index">01</span>下载与安装</h2>
+          <h3>确认手机与仪表是否兼容</h3>
+          <p>NinebotDash 提供 iOS 与 Android 两个客户端。iPhone 需要 iOS 16.0 或更高版本；Android 与鸿蒙设备需要 Android 8.0 或更高版本。主力适配九号 5 寸 848×480 全彩仪表，并实验性支持九号 4.3 寸、7 寸以及极核 6.2 寸仪表。</p>
+          <div class="ninebotdash_docs-grid">
+            <div class="ninebotdash_docs-card">
+              <strong>iOS 端安装</strong>
+              <p>下载未签名 IPA。已安装 TrollStore 的设备可直接安装；普通设备需使用 Sideloadly、AltStore 或 SideStore 完成签名。首次打开前按系统提示信任签名证书。</p>
+            </div>
+            <div class="ninebotdash_docs-card">
+              <strong>Android / 鸿蒙</strong>
+              <p>下载 Android release APK 后直接安装，并按系统提示允许当前文件管理器安装未知来源应用。同包名版本支持覆盖升级。</p>
+            </div>
+          </div>
+          <div class="ninebotdash_docs-prereq"><strong>下载入口</strong>两种客户端共用同一个下载入口。安装前请确认文件来源，避免使用来源不明的二次修改包。</div>
+          <p><a href="https://go.codfolio.com/?type=NinebotDash">前往 NinebotDash 下载入口</a></p>
+          <div class="ninebotdash_docs-callout is-warning">
+            <h4>iOS 免费签名可能需要续签</h4>
+            <p>使用免费 Apple ID 签名安装时，证书通常每 7 天需要续签一次。到期后 App 无法打开属于签名失效，重新签名安装即可，不代表仪表或投屏协议故障。</p>
+          </div>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="permissions">
+          <h2><span class="ninebotdash_docs-index">02</span>授予必要权限</h2>
+          <h3>首次打开时完成权限设置</h3>
+          <p>NinebotDash 不依赖账号登录。首次启动后按照系统提示授予权限，避免连接仪表后出现测速中断、无法发现设备或锁屏停止运行。</p>
+          <ol>
+            <li><strong>定位权限：</strong>建议选择“始终允许”。车速、里程、路线规划和投屏状态需要持续使用定位能力。</li>
+            <li><strong>本地网络 / 附近设备：</strong>用于连接仪表热点、发现极核仪表地址、读取蓝牙遥测与发送投屏画面。</li>
+            <li><strong>运动与健身：</strong>允许应用读取手机传感器，以 GPS 与六轴惯导融合方式估算车速与纵向 G 值。</li>
+            <li><strong>通知权限：</strong>用于前台服务状态、连接提示和版本更新提醒，可根据个人偏好调整。</li>
+          </ol>
+          <div class="ninebotdash_docs-callout">
+            <h4>权限被拒绝后去哪里修改？</h4>
+            <p>iOS 可进入“设置 → 隐私与安全性 → 定位服务 / 本地网络”；Android 与鸿蒙可进入“应用设置 → NinebotDash → 权限”。开启权限后建议重新打开应用。</p>
+          </div>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="connect">
+          <h2><span class="ninebotdash_docs-index">03</span>连接仪表并投屏</h2>
+          <h3>九号仪表连接步骤</h3>
+          <ol>
+            <li>在车机或“九号出行”中开启仪表投屏等待状态。</li>
+            <li>打开手机 Wi-Fi，连接仪表热点。Android 可在 NinebotDash 内选择 Wi-Fi Direct 直连。</li>
+            <li>从手机多任务后台彻底关闭“九号出行”，避免它继续占用仪表端口与蓝牙连接。</li>
+            <li>回到 NinebotDash，确认仪表尺寸。九号 5 寸保持 848×480 默认设置。</li>
+            <li>选择喜欢的主题和 15 FPS 推荐档位，点击“开始投屏”。</li>
+            <li>状态显示已连接后，可锁屏继续投屏。骑行途中请把手机固定稳妥。</li>
+          </ol>
+          <h3>极核 6.2 寸连接步骤</h3>
+          <p>手机连接极核仪表 Wi-Fi 后直接发起投屏。App 会在当前 Wi-Fi 子网的 TCP 10930 端口扫描仪表地址，并自动记住上次成功连接的 IP，无需每次手动填写。分辨率与帧率选项根据屏幕规格自动开放。</p>
+          <figure class="ninebotdash_docs-figure">
+            <button type="button" class="ninebotdash_docs-figure-btn" aria-label="放大查看 NinebotDash 全彩仪表投屏效果">
+              <img src="../imgase/ninebotdash_theme-cockpit.webp?v=20261202b" width="848" height="480" alt="NinebotDash 超跑座舱主题投屏效果" loading="lazy">
+              <span class="ninebotdash_docs-zoom">点击查看原图</span>
+            </button>
+            <figcaption>NinebotDash 超跑座舱主题投屏画面。实际主题可在 App 内切换。</figcaption>
+          </figure>
+          <div class="ninebotdash_docs-table-wrap">
+            <table class="ninebotdash_docs-table">
+              <thead>
+                <tr><th>仪表尺寸</th><th>常用默认地址</th><th>分辨率</th><th>支持状态</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>九号 5 寸</strong></td><td>192.168.1.1</td><td>848 × 480</td><td>主力支持</td></tr>
+                <tr><td><strong>九号 4.3 寸</strong></td><td>192.168.169.1</td><td>480 × 272</td><td>实验性支持</td></tr>
+                <tr><td><strong>九号 7 寸</strong></td><td>根据车机设置</td><td>1024 × 600</td><td>实验性支持</td></tr>
+                <tr><td><strong>极核 6.2 寸</strong></td><td>自动扫描 TCP 10930</td><td>1024 × 480 / 484 等</td><td>实验性支持</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ninebotdash_docs-callout is-warning">
+            <h4>连接前先关闭官方 App 后台</h4>
+            <p>官方 App 占用仪表 UDP 5012 / 5013、极核 TCP 端口或蓝牙连接时，NinebotDash 可能一直等待、延迟升高或断连。若顶部出现端口占用提示，可尝试“抢回端口”后重新投屏。</p>
+          </div>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="themes">
+          <h2><span class="ninebotdash_docs-index">04</span>主题与数据显示</h2>
+          <h3>在主题画廊中选择仪表</h3>
+          <p>App 内置曲速穿梭、战机导航、超跑座舱、动能竞速、锋线竞速、超维引擎、Moto Sport、运动霓虹、赛道遥测与极简高亮十套主题。可从官方与社区分类中浏览、预览并切换。</p>
+          <ul>
+            <li>最高刻度可在 60、80、100、120 km/h 间调整。</li>
+            <li>导航视口可随主题热插拔，发起导航时次要装饰区会自动让位。</li>
+            <li>有实时功率源时显示整瓦功率与回收；没有功率源时自动切换为纵向 ±G。</li>
+            <li>带原厂胎压传感器的车型显示胎压胎温；没有传感器时对应区域自动折叠。</li>
+          </ul>
+          <div class="ninebotdash_docs-split-figures">
+            <figure class="ninebotdash_docs-figure">
+              <button type="button" class="ninebotdash_docs-figure-btn" aria-label="放大查看 Moto Sport 主题">
+                <img src="../imgase/ninebotdash_theme-motosport.webp?v=20261202b" width="848" height="480" alt="Moto Sport 主题仪表效果" loading="lazy">
+                <span class="ninebotdash_docs-zoom">点击查看原图</span>
+              </button>
+              <figcaption>Moto Sport：斜体大车速、三色速度带与功率弧。</figcaption>
+            </figure>
+            <figure class="ninebotdash_docs-figure">
+              <button type="button" class="ninebotdash_docs-figure-btn" aria-label="放大查看运动霓虹主题">
+                <img src="../imgase/ninebotdash_theme-cyber.webp" width="848" height="480" alt="运动霓虹主题仪表效果" loading="lazy">
+                <span class="ninebotdash_docs-zoom">点击查看原图</span>
+              </button>
+              <figcaption>运动霓虹：青紫速度环与高对比度夜间界面。</figcaption>
+            </figure>
+          </div>
+          <h3>两种基础数据模式</h3>
+          <p><strong>仅手机测速：</strong>安装后即可使用，不需要蓝牙凭证。手机 GPS 与六轴惯导负责车速、极速、均速、里程、时长与 G 值。</p>
+          <p><strong>离线蓝牙遥测：</strong>导入用户自行准备的兼容凭证后，可读取实车车速、功率、回收、电量、电压、续航与支持的胎压数据。蓝牙断开自动回退至 GPS 测速。</p>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="navigation">
+          <h2><span class="ninebotdash_docs-index">05</span>高德骑行导航</h2>
+          <h3>申请高德 Web 服务 Key</h3>
+          <ol>
+            <li>登录高德开放平台控制台，完成个人实名认证。</li>
+            <li>创建一个应用，并添加 Key。</li>
+            <li>服务平台必须选择“Web 服务”，不要选择 JS API、iOS 或 Android 平台。</li>
+            <li>个人使用场景下，IP 白名单可留空；创建完成后复制 Key。</li>
+          </ol>
+          <h3>在 App 中保存并验证</h3>
+          <ol>
+            <li>打开 NinebotDash 的“高德骑行导航”。</li>
+            <li>粘贴 Key，点击“保存并验证 Key”。</li>
+            <li>选择电动车或自行车模式，搜索目的地并开始路线规划。</li>
+            <li>路线会动态进入当前主题的导航视口，可随时切换其他主题。</li>
+          </ol>
+          <figure class="ninebotdash_docs-figure">
+            <button type="button" class="ninebotdash_docs-figure-btn" aria-label="放大查看战机导航仪表画面">
+              <img src="../imgase/ninebotdash_theme-navhud.webp?v=20261202b" width="848" height="480" alt="战机导航主题中的路线、转向距离与车速" loading="lazy">
+              <span class="ninebotdash_docs-zoom">点击查看原图</span>
+            </button>
+            <figcaption>导航路线、转向距离与骑行数据同时显示在当前主题内。</figcaption>
+          </figure>
+          <div class="ninebotdash_docs-callout">
+            <h4>仪表热点没有互联网也能导航</h4>
+            <p>投屏通信可以绑定仪表 Wi-Fi，导航请求继续使用手机蜂窝数据，因此不会打断音乐或通话。弱网时可切换本地矢量路线显示。</p>
+          </div>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="bluetooth">
+          <h2><span class="ninebotdash_docs-index">06</span>蓝牙遥测与电量</h2>
+          <h3>导入离线蓝牙凭证</h3>
+          <p>该功能为可选项，需要用户自行准备本车的 32 位或 64 位十六进制兼容凭证。NinebotDash 不内置凭证提取功能，也不提供自动配对或写密钥操作。</p>
+          <ol>
+            <li>车辆通电，并把手机放在车辆附近。</li>
+            <li>进入“九号蓝牙连接”，扫描附近九号车辆并选择目标设备。</li>
+            <li>核对自动填入或手动输入的 14 位车架号。</li>
+            <li>粘贴离线蓝牙凭证，选择正确的车型预设并保存。</li>
+            <li>首次连接成功后，应用会记住设备，后续可免扫描直连。</li>
+          </ol>
+          <h3>电量显示方式</h3>
+          <ul>
+            <li><strong>原厂库仑计：</strong>连接车辆蓝牙后直接读取原厂电量与双模式剩余续航。</li>
+            <li><strong>蓝牙 BMS：</strong>支持兼容的智能保护板，读取 SOC、电压、电流、单体压差与温度。</li>
+            <li><strong>电压估算：</strong>无库仑计车型可选择 48V、60V、72V 平台、电池类型与容量进行估算。</li>
+            <li><strong>小哈锂电：</strong>开启广播读取并绑定对应电池，减少多块电池串台。</li>
+          </ul>
+          <div class="ninebotdash_docs-callout is-safe">
+            <h4>默认只读，不发送控车指令</h4>
+            <p>蓝牙凭证仅加密存储在本机。应用不实现改车、锁车或控车指令。请勿向陌生人提供凭证、账号密码或验证码。</p>
+          </div>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="performance">
+          <h2><span class="ninebotdash_docs-index">07</span>帧率与连接保护</h2>
+          <h3>为什么推荐 15 FPS？</h3>
+          <p>15 FPS 是 Wi-Fi 环境下的推荐低延迟档位。仪表网络带宽、车机解码能力与手机后台状态都会影响最终延迟。若出现画面越用越慢、解码积压或明显延迟，优先降低帧率。</p>
+          <div class="ninebotdash_docs-grid">
+            <div class="ninebotdash_docs-card">
+              <strong>动态关键帧保护</strong>
+              <p>应用会根据链路状态保护关键帧并清理心跳积压，减少花屏、黑屏与长时间等待。</p>
+            </div>
+            <div class="ninebotdash_docs-card">
+              <strong>静止低帧保活</strong>
+              <p>车辆静止且无动力输出时降低帧率，为车机清理缓存；一旦起步或功率变化立即恢复动态帧率。</p>
+            </div>
+          </div>
+          <h3>锁屏与后台运行</h3>
+          <p>开始投屏后可锁屏，系统前台服务继续保持连接。建议关闭手机针对 NinebotDash 的严格省电限制，并保持定位权限为“始终允许”。</p>
+          <div class="ninebotdash_docs-callout is-warning">
+            <h4>实验性屏幕支持可能随车型变化</h4>
+            <p>极核 6.2 寸、九号 4.3 寸与 7 寸支持受车型、固件、屏幕尺寸协商和网络环境影响。若无法连接，请先确认屏幕型号与 IP，再尝试默认尺寸设置。</p>
+          </div>
+        </section>
+
+        <section class="ninebotdash_docs-section" id="troubleshooting">
+          <h2><span class="ninebotdash_docs-index">08</span>故障排查</h2>
+          <div class="ninebotdash_docs-trouble">
+            <article>
+              <h3>一直显示“等待仪表回应”</h3>
+              <p><strong>依次检查：</strong></p>
+              <ul>
+                <li>手机连接的是仪表热点，而不是家庭 Wi-Fi 或纯蜂窝网络。</li>
+                <li>仪表已经进入投屏等待页面。</li>
+                <li>iOS 本地网络、Android 附近设备权限已开启。</li>
+                <li>仪表尺寸和 IP 是否与车型一致。</li>
+              </ul>
+            </article>
+            <article>
+              <h3>画面延迟 1–3 秒</h3>
+              <p><strong>处理方法：</strong></p>
+              <ul>
+                <li>从后台彻底关闭“九号出行”或“极核”官方 App。</li>
+                <li>使用“抢回端口”或重启投屏。</li>
+                <li>把帧率调整为推荐的 15 FPS。</li>
+                <li>保持手机与仪表距离较近，减少 Wi-Fi 干扰。</li>
+              </ul>
+            </article>
+            <article>
+              <h3>无法导入或匹配蓝牙凭证</h3>
+              <p><strong>可能原因：</strong>凭证与车辆不一致、SN 填错、车辆尚未完成蓝牙配对。</p>
+              <p><strong>处理方法：</strong>重新核对 14 位 SN 与凭证，确认车辆已完成官方蓝牙配对，再扫描设备。</p>
+            </article>
+            <article>
+              <h3>无感解锁后扫描不到车辆</h3>
+              <p>车辆可能停止广播蓝牙名称。NinebotDash 会检索系统已连接设备进行复用。若仍失败，先关闭官方 App 后重新扫描。</p>
+            </article>
+            <article>
+              <h3>高德导航无法规划路线</h3>
+              <p>确认 Key 类型为“Web 服务”，Key 已完成验证，并检查手机蜂窝数据是否开启。道路数据与路线结果以高德接口返回为准。</p>
+            </article>
+            <article>
+              <h3>主题文字区域看起来拥挤</h3>
+              <p>先确认仪表尺寸选择是否正确；4.3 寸小屏可开启简易导航模式；再调整最高速度刻度并切换为布局更简洁的主题。</p>
+            </article>
+          </div>
+          <div class="ninebotdash_docs-callout">
+            <h4>提交故障时附上脱敏日志</h4>
+            <p>在 App 底部导出 TXT 日志，并说明手机系统、仪表尺寸、主题、网络方式和复现步骤。日志可能仍包含环境信息，公开提交前请自行检查并脱敏。</p>
+          </div>
+        </section>
+
+        <div class="ninebotdash_docs-ending">
+          <h2>准备连接你的全彩仪表？</h2>
+          <p>下载 NinebotDash，选择主题并开始投屏。遇到其他问题时，可前往项目问题区查看进展。</p>
+          <div class="ninebotdash_docs-actions">
+            <a class="ninebotdash_docs-action" href="https://go.codfolio.com/?type=NinebotDash">免费下载 NinebotDash</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <dialog class="ninebotdash_docs-dialog" id="ninebotdash_docs-dialog" aria-label="教程图片放大查看">
+      <button class="ninebotdash_docs-dialog-close" type="button" aria-label="关闭大图">×</button>
+      <img src="" alt="" width="848" height="480">
+    </dialog>
+  </main>
+
+  <footer class="ninebotdash_footer">
+    <div class="ninebotdash_container">
+      <div class="ninebotdash_footer-main">
+        <div class="ninebotdash_footer-brand">
+          <a class="ninebotdash_brand" href="../index.html">
+            <img src="../imgase/ninebotdash_app-icon.png" width="46" height="46" alt="NinebotDash 图标" loading="lazy">
+            <span class="ninebotdash_brand-copy"><strong>NinebotDash</strong><small>FLUXCLUSTER HMI</small></span>
+          </a>
+          <p>面向九号与极核全彩 TFT 仪表的跨平台开源投屏工具。教程内容以项目公开说明为准，实际兼容性因车型与固件版本而异。</p>
+        </div>
+        <div class="ninebotdash_footer-links">
+          <div>
+            <h3>产品</h3>
+            <a href="../index.html#ninebotdash_features">产品特性</a>
+            <a href="../index.html#ninebotdash_themes">主题画廊</a>
+            <a href="index.html">使用教程</a>
+          </div>
+          <div>
+            <h3>支持</h3>
+            <a href="#troubleshooting">故障排查</a>
+          </div>
+          <div>
+            <h3>关于本站</h3>
+            <a href="../privacy.html">隐私说明</a>
+            <a href="../terms.html">使用条款</a>
+            <a href="../contact.html">联系我们</a>
+          </div>
+        </div>
+      </div>
+      <div class="ninebotdash_footer-disclaimer">
+        <p><strong>非官方声明：</strong>Ninebot、Segway、九号、ZEEHO、极核及相关标识均归各自权利人所有。NinebotDash 是独立第三方开源项目，与车辆制造商无隶属、合作、授权或背书关系。</p>
+        <p><strong>骑行安全：</strong>仪表数据仅作辅助显示，请以车辆原厂显示和实际道路状况为准。骑行途中请勿低头操作手机。</p>
+      </div>
+      <div class="ninebotdash_footer-bottom">
+        <p>© 2026 NinebotDash · 使用教程</p>
+        <p>GPL-3.0-only · 内容依据项目公开资料整理</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="ninebotdash_back-top" type="button" aria-label="返回页面顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <script src="../static/js/ninebotdash_main.js?v=20261202b" defer></script>
+  <script src="ninebotdash_docs.js?v=20261202b" defer></script>
+</body>
+</html>
